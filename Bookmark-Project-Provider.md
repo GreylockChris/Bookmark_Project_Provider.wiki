@@ -59,5 +59,5 @@ Figure 6 above shows the default preferences.
 
 “We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
 
-chris@greylock-technology.com
+support@greylock-technology.com
 
