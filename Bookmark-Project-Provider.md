@@ -1,0 +1,57 @@
+Bookmark Project Provider
+By
+ 
+
+# Introduction
+
+The Bookmark Project Provider is designed to make it relatively easy to add bookmarks or free text label comments to one or more VIs from the LabVIEW Project window without having to open the VI, navigate to its block diagram and adding the comment.
+
+For convenience, the option to select up to four (4) favourite bookmarks that can be quickly added with a single click is also provided along with the ability to customise the colour of the created free text label.
+
+# Getting Started
+
+LabVIEW must be restarted following installation in order to make the Bookmark Project Provider available.
+
+Once installed the Bookmark Project Provider can be invoked by selecting one of more VIs in the LabVIEW Project. This will cause the item right click menu to be displayed. The menus differ very slightly depending on the number of items selected.
+
+ 
+Figure 1-Single Item Right Click Menu
+
+ 
+Figure 2-Multiple item right click menu
+
+Selecting either of these two options launches the Add Bookmark User Interface shown below:
+
+ 
+Figure 3-Add Bookmark User Interface
+The Add Bookmark user interface features a central text input area where new bookmark text can be added along with four buttons, each providing a predefined bookmark that can be quickly added to the text area above.
+
+Hovering (or clicking) over the central text input area, highlighted by a text message inviting you to start typing, will immediately place keyboard focus on this input box.
+
+If at any point the text entered contains a bookmark, then the bookmark text will be set to bold and the font colour changed to highlight it. 
+
+ 
+Figure 4-User interface showing bookmarks highlighted
+
+Clicking one of the predefined bookmark buttons places that bookmark into the text entry window at the current cursor position.
+
+When you are done editing the bookmark text, click ‘Create Bookmark’ to place a free label on the selected VI(s) block diagram.
+
+ 
+Figure 5-Free label containing bookmark / text
+
+Clicking preferences launches the preferences editor where the four (4) predefined bookmarks can be edited and the colour of the resulting free label adjusted.
+
+ 
+Figure 6-Preferences editor
+
+To edit any of the four buttons simply edit the text in the White text entry box immediately below the button. Note that any text can be added, it does not need to contain #, if you simply want to add some text such as a part number or author name.
+
+Click on the Bookmark colour selector to bring up the colour selection palette. This allows the selection of a background colour for any free labels created using this project provider.
+
+Click ‘Save’ to save your edited preference, changes take effect immediately. Click cancel to revert to the previous preferences.
+
+Figure 6 shows the default preferences.
+
+“We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” (mailto:chris@greylock-technology.com)
+
