@@ -45,6 +45,8 @@ Figure 5-Free label containing bookmark / text
 
 Clicking preferences launches the preferences editor where the four (4) predefined bookmarks can be edited and the colour of the resulting free label adjusted.
 
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image007.jpg)
+
 Figure 6-Preferences editor
 
 To edit any of the four buttons simply edit the text in the White text entry box immediately below the button. Note that any text can be added, it does not need to contain #, if you simply want to add some text such as a part number or author name.
@@ -53,7 +55,9 @@ Click on the Bookmark colour selector to bring up the colour selection palette. 
 
 Click ‘Save’ to save your edited preference, changes take effect immediately. Click cancel to revert to the previous preferences.
 
-Figure 6 shows the default preferences.
+Figure 6 above shows the default preferences.
 
-“We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” chris@greylock-technology.com
+“We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
+
+chris@greylock-technology.com
 
