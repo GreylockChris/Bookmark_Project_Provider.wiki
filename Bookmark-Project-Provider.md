@@ -1,6 +1,3 @@
-Bookmark Project Provider
-By
- 
 
 # Introduction
 
@@ -53,5 +50,5 @@ Click ‘Save’ to save your edited preference, changes take effect immediately
 
 Figure 6 shows the default preferences.
 
-“We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” (mailto:chris@greylock-technology.com)
+“We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” chris@greylock-technology.com
 
