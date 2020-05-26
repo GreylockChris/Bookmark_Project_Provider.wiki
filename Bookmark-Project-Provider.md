@@ -7,7 +7,7 @@ For convenience, the option to select up to four (4) favourite bookmarks that ca
 
 # Getting Started
 
-LabVIEW must be restarted following installation in order to make the Bookmark Project Provider available.
+****LabVIEW must be restarted following installation in order to make the Bookmark Project Provider available.****
 
 Once installed the Bookmark Project Provider can be invoked by selecting one of more VIs in the LabVIEW Project. This will cause the item right click menu to be displayed. The menus differ very slightly depending on the number of items selected.
 
