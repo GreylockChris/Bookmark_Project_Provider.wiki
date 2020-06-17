@@ -1,4 +1,4 @@
-![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/Bookmark_Logo.jpg)
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/Bookmark_Logo.png)
 
 # Introduction
 
