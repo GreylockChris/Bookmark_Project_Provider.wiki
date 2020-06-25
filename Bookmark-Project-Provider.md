@@ -66,6 +66,8 @@ To view the bookmarks you create (or any others for that matter) you should perf
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image008.jpg)
 
+Figure-7 Bookmark Manager
+
 “We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
 
 support@greylock-technology.com
