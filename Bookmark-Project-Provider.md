@@ -58,6 +58,14 @@ Click ‘Save’ to save your edited preference, changes take effect immediately
 
 Figure 6 above shows the default preferences.
 
+To view the bookmarks you create (or any others for that matter) you should perform one of two following actions:
+
+1.     Open the VI(s) to which the bookmark was added and navigate manually to it on the block diagram.
+
+2.     From the Project window or any open VI, select **View > Bookmark Manager** to launch the bookmark manager. This lists all bookmarks in VI(s) that are currently in memory. Double-clicking on a bookmark in bookmark manager immediately takes you to that bookmark.
+
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image008.jpg)
+
 “We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
 
 support@greylock-technology.com
