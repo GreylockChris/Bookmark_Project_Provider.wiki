@@ -76,7 +76,7 @@ Figure-8 Bookmark Manager
 
 Version 2.0.0.0 (and later) adds several further options for creating bookmarks and makes standardising on “preferred” bookmarks even easier. 
 
-Bookmark Suggester
+# Bookmark Suggester
 
 Enabled using the preferences window (figure 7 above) the Bookmark suggester is an additional tool that suggests appropriate bookmarks as you type them into the bookmark editor window. Once enabled it is automatically launched when typing a # (hash) character into the New Bookmark editor window as shown below.
 
