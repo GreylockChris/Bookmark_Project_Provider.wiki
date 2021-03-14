@@ -34,11 +34,11 @@ Figure 3-Add Bookmark User Interface
 
 The Add Bookmark user interface features a central text input area where new bookmark text can be added along with four buttons, each providing a predefined bookmark that can be quickly added to the text area above.
 
-Hovering (or clicking) over the central text input area, highlighted by a text message inviting you to start typing, will immediately place keyboard focus on this input box.
+Hovering (or clicking) over the central text input area, highlighted by a text message inviting you to start typing, will immediately place the keyboard focus on this input box.
 
 If at any point the text entered contains a bookmark, then the bookmark text will be set to bold and the font colour changed to highlight it. 
 
-![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image005.jpg)
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image006.jpg)
  
 Figure 4-User interface showing bookmarks highlighted
 
@@ -46,13 +46,13 @@ Clicking one of the predefined bookmark buttons places that bookmark into the te
 
 When you are done editing the bookmark text, click ‘Create Bookmark’ to place a free label on the selected VI(s) block diagram.
 
- ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image006.jpg)
+ ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image007.jpg)
 
 Figure 5-Free label containing bookmark / text
 
 Clicking preferences launches the preferences editor where the four (4) predefined bookmarks can be edited and the colour of the resulting free label adjusted.
 
-![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image007.jpg)
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image008.jpg)
 
 Figure 6-Preferences editor
 
@@ -70,7 +70,7 @@ To view the bookmarks you create (or any others for that matter) you should perf
 
 2. From the Project window or any open VI, select **View > Bookmark Manager** to launch the bookmark manager. This lists all bookmarks in VI(s) that are currently in memory. Double-clicking on a bookmark in bookmark manager immediately takes you to that bookmark.
 
-![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image008.jpg)
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image009.jpg)
 
 Figure-7 Bookmark Manager
 
