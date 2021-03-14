@@ -30,7 +30,7 @@ Selecting either of these two options launches the Add Bookmark User Interface s
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image005.jpg)
  
-Figure 3-Add Bookmark User Interface
+Figure 4-Add Bookmark User Interface
 
 The Add Bookmark user interface features a central text input area where new bookmark text can be added along with four buttons, each providing a predefined bookmark that can be quickly added to the text area above.
 
@@ -40,7 +40,7 @@ If at any point the text entered contains a bookmark, then the bookmark text wil
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image006.jpg)
  
-Figure 4-User interface showing bookmarks highlighted
+Figure 5-User interface showing bookmarks highlighted
 
 Clicking one of the predefined bookmark buttons places that bookmark into the text entry window at the current cursor position.
 
@@ -48,13 +48,13 @@ When you are done editing the bookmark text, click ‘Create Bookmark’ to plac
 
  ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image007.jpg)
 
-Figure 5-Free label containing bookmark / text
+Figure 6-Free label containing bookmark / text
 
 Clicking preferences launches the preferences editor where the four (4) predefined bookmarks can be edited and the colour of the resulting free label adjusted.
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image008.jpg)
 
-Figure 6-Preferences editor
+Figure 7-Preferences editor
 
 To edit any of the four buttons simply edit the text in the White text entry box immediately below the button. Note that any text can be added, it does not need to contain #, if you simply want to add some text such as a part number or author name.
 
@@ -72,7 +72,7 @@ To view the bookmarks you create (or any others for that matter) you should perf
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image009.jpg)
 
-Figure-7 Bookmark Manager
+Figure-8 Bookmark Manager
 
 “We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
 
