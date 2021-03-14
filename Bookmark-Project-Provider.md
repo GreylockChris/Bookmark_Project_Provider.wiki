@@ -84,6 +84,26 @@ Enabled using the preferences window (figure 7 above) the Bookmark suggester is 
 
 Figure-9 Bookmark Suggester
 
+Its contents (suggestions) comprise of bookmarks from the following sources:
+•	Recently added bookmarks
+•	Preferred bookmarks 
+•	Currently used bookmarks in the active VI/Project (depending on context in which tool was launched)
+
+Continuing to type the characters of the desired bookmark will filter the suggested items further. Items can be selected by continuing to type the bookmark or using the UP / DOWN cursor buttons to navigate the list.
+
+Hitting Enter will select the currently selection item. If no item is selected, then the typed bookmark text will be selected.
+
+The bookmark suggester will maintain its own list of recently used bookmarks. Optionally set using the preferences window (figure 7 above) it will include bookmarks found in the current VI or project depending on the context in which it was launched. 
+
+To include your own list of preferred bookmarks add them to the file that has been automatically created for you at the following location:
+
+** C:\Users\Public\Documents\Greylock Technology\preferredbookmarks.txt
+
+Items should be comma separated in the following format:
+
+** #ExampleBookmark1,#ExampleBookmark2
+
+
 “We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
 
 support@greylock-technology.com
