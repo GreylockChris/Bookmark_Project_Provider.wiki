@@ -114,7 +114,23 @@ You can invoke the New Bookmark editor by right-clicking on an existing free tex
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image010.jpg)
 
-Figure 10-Add Bookmark Right-Click Option
+Figure 10-Add Bookmark Right-Click Option for free text labels
+
+# Video Examples
+
+The following instructional videos show the various ways of invoking the Bookmark Project Provider or associated tools.
+
+Bookmark Project Provider
+
+https://youtu.be/WGmc5QvOSkk
+
+Bookmark Quick Drop Plugin
+
+https://youtu.be/RpgvAnN4DJY
+
+Bookmark Right Click Plugin
+
+https://youtu.be/LjrmfSzTTWo
 
 “We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
 
