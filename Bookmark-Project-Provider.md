@@ -103,6 +103,18 @@ Items should be comma-separated in the following format:
 
 **#ExampleBookmark1,#ExampleBookmark2**
 
+# Bookmark Quick Drop Shortcut
+
+You can invoke the New Bookmark editor by launching Quick Drop from the Block Diagram using the Ctrl + Space key combination immediately followed by Ctrl + M
+
+
+# Bookmark Right Click Plugin
+
+You can invoke the New Bookmark editor by right-clicking on an existing free text label on the block diagram of a VI and selecting the Add Bookmark item.
+
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image010.jpg)
+
+Figure 10-Add Bookmark Right-Click Option
 
 “We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
 
