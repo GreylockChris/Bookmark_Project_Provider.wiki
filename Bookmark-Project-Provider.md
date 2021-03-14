@@ -10,8 +10,7 @@ The Bookmark Project Provider is designed to make it relatively easy to add book
 
 **You will be prompted to restart LabVIEW as part of the installation process. LabVIEW must be restarted following installation to make the Bookmark Project Provider available.**
 
-![]
-(https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image002.png)
+
 
 # Getting Started
 
