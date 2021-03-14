@@ -78,7 +78,7 @@ Version 2.0.0.0 (and later) adds several further options for creating bookmarks 
 
 # Bookmark Suggester
 
-Enabled using the preferences window (figure 7 above) the Bookmark suggester is an additional tool that suggests appropriate bookmarks as you type them into the bookmark editor window. Once enabled it is automatically launched when typing a # (hash) character into the New Bookmark editor window as shown below.
+Enabled using the preferences window (figure 7 above) the Bookmark suggester is an additional tool that suggests appropriate bookmarks as you type into the bookmark editor window. Once enabled it is automatically launched when typing a # (hash) character into the New Bookmark editor window as shown below.
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image010.jpg)
 
@@ -87,15 +87,15 @@ Figure-9 Bookmark Suggester
 Its contents (suggestions) comprise of bookmarks from the following sources:
 •	Recently added bookmarks
 •	Preferred bookmarks 
-•	Currently used bookmarks in the active VI/Project (depending on context in which tool was launched)
+•	Currently used bookmarks in the active VI/Project (depending on the context in which tool was launched)
 
 Continuing to type the characters of the desired bookmark will filter the suggested items further. Items can be selected by continuing to type the bookmark or using the UP / DOWN cursor buttons to navigate the list.
 
-Hitting Enter will select the currently selection item. If no item is selected, then the typed bookmark text will be selected.
+Hitting Enter will select the currently selected item. If no item is selected, then the typed bookmark text will be selected.
 
 The bookmark suggester will maintain its own list of recently used bookmarks. Optionally set using the preferences window (figure 7 above) it will include bookmarks found in the current VI or project depending on the context in which it was launched. 
 
-To include your own list of preferred bookmarks add them to the file that has been automatically created for you at the following location:
+To include your own list of preferred bookmarks, add them to the file that has been automatically created for you at the following location:
 
 **C:\Users\Public\Documents\Greylock Technology\preferredbookmarks.txt**
 
