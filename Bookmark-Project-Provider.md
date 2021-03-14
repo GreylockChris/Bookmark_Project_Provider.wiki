@@ -12,6 +12,7 @@ The Bookmark Project Provider is designed to make it relatively easy to add book
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image002.jpg)
 
+Figure 1-Prompt to restart LabVIEW
 
 # Getting Started
 
@@ -19,7 +20,7 @@ Once installed the Bookmark Project Provider can be invoked by selecting one of 
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image003.jpg)
 
-Figure 1-Single Item Right-Click Menu
+Figure 2-Single Item Right-Click Menu
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image004.jpg)
  
