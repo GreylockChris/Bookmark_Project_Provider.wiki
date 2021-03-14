@@ -4,7 +4,11 @@
 
 The Bookmark Project Provider is designed to make it relatively easy to add bookmarks or free text label comments to one or more VIs from the LabVIEW Project window without having to open the VI, navigate to its block diagram and adding the comment.
 
-For convenience, the option to select up to four (4) favourite bookmarks that can be quickly added with a single click is also provided along with the ability to customise the colour of the created free text label.
+ This toolkit does also provide options for adding Bookmarks to open VIs from their block diagram and makes creating them easier and more useful than ever.
+
+# Installation
+
+**You will be prompted to restart LabVIEW as part of the installation process. LabVIEW must be restarted following installation to make the Bookmark Project Provider available.**
 
 # Getting Started
 
