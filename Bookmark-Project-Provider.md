@@ -24,11 +24,11 @@ Figure 2-Single Item Right-Click Menu
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image004.jpg)
  
-Figure 2-Multiple item right click menu
+Figure 3-Multiple item right click menu
 
 Selecting either of these two options launches the Add Bookmark User Interface shown below:
 
-![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image004.jpg)
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image005.jpg)
  
 Figure 3-Add Bookmark User Interface
 
