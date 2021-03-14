@@ -74,6 +74,16 @@ To view the bookmarks you create (or any others for that matter) you should perf
 
 Figure-8 Bookmark Manager
 
+Version 2.0.0.0 (and later) adds several further options for creating bookmarks and makes standardising on “preferred” bookmarks even easier. 
+
+Bookmark Suggester
+
+Enabled using the preferences window (figure 7 above) the Bookmark suggester is an additional tool that suggests appropriate bookmarks as you type them into the bookmark editor window. Once enabled it is automatically launched when typing a # (hash) character into the New Bookmark editor window as shown below.
+
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image010.jpg)
+
+Figure-9 Bookmark Suggester
+
 “We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
 
 support@greylock-technology.com
