@@ -97,11 +97,11 @@ The bookmark suggester will maintain its own list of recently used bookmarks. Op
 
 To include your own list of preferred bookmarks add them to the file that has been automatically created for you at the following location:
 
-** C:\Users\Public\Documents\Greylock Technology\preferredbookmarks.txt
+**C:\Users\Public\Documents\Greylock Technology\preferredbookmarks.txt**
 
-Items should be comma separated in the following format:
+Items should be comma-separated in the following format:
 
-** #ExampleBookmark1,#ExampleBookmark2
+**#ExampleBookmark1,#ExampleBookmark2**
 
 
 “We hope you enjoy using this and the many more tools and utilities we have planned at Greylock Technology” 
