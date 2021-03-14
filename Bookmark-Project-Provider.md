@@ -112,7 +112,7 @@ You can invoke the New Bookmark editor by launching Quick Drop from the Block Di
 
 You can invoke the New Bookmark editor by right-clicking on an existing free text label on the block diagram of a VI and selecting the Add Bookmark item.
 
-![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image010.jpg)
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image011.jpg)
 
 Figure 10-Add Bookmark Right-Click Option for free text labels
 
