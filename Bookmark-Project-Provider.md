@@ -17,9 +17,8 @@ The Bookmark Project Provider is designed to make it relatively easy to add book
 
 Once installed the Bookmark Project Provider can be invoked by selecting one of more VIs in the LabVIEW Project. This will cause the item right-click menu to be displayed. The menus differ very slightly depending on the number of items selected.
 
-![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image002.jpg)
  
-Figure 1-Single Item Right Click Menu
+Figure 1-Single Item Right-Click Menu
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image003.jpg)
  
