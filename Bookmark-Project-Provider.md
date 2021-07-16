@@ -44,7 +44,7 @@ Figure 5-User interface showing bookmarks highlighted
 
 Clicking one of the predefined bookmark buttons places that bookmark into the text entry window at the current cursor position.
 
-When you are done editing the bookmark text, click ‘Create Bookmark’ to place a free label on the selected VI(s) block diagram.
+When you are done editing the bookmark text, click ‘Create Bookmark’(or use the keyboard combo Ctrl + Enter) to place a free label on the selected VI(s) block diagram.
 
  ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image007.jpg)
 
@@ -58,7 +58,9 @@ Figure 7-Preferences editor
 
 To edit any of the four buttons simply edit the text in the White text entry box immediately below the button. Note that any text can be added, it does not need to contain #, if you simply want to add some text such as a part number or author name.
 
-Click on the Bookmark colour selector to bring up the colour selection palette. This allows the selection of a background colour for any free labels created using this project provider.
+Click on the Bookmark colour selector to bring up the colour selection palette. This allows the selection of a background colour or text colour for any free labels created using this project provider.
+
+By default new Bookmarks are created as the Top, leftmost item on the block diagram however the preferences editor allows a custom location to be specified.
 
 Click ‘Save’ to save your edited preference, changes take effect immediately. Click cancel to revert to the previous preferences.
 
