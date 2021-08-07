@@ -138,3 +138,10 @@ https://youtu.be/LjrmfSzTTWo
 
 support@greylock-technology.com
 
+Appendix:3rd party content
+
+The installation package for The Bookmark Project Provider replaces a VI in VI.lib with an alternative provided by National Instruments in a public forum as mitigation for a Right-Click Menu Bug. Read more about this bug and its’ mitigation here:
+
+https://forums.ni.com/t5/LabVIEW-Shortcut-Menu-Plug-Ins/Bug-Fix-for-ALL-Right-Click-Menu-Plug-Ins-LV2015-to-2019/ta-p/4016064?profile.language=en
+
+This VI was included in the package with the kind permission of National Instruments.
