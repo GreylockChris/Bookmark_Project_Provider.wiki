@@ -107,7 +107,16 @@ Items should be comma-separated in the following format:
 
 # Bookmark Quick Drop Shortcut
 
-You can invoke the New Bookmark editor by launching Quick Drop from the Block Diagram using the Ctrl + Space key combination immediately followed by Ctrl + M
+You can invoke the New Bookmark editor by launching Quick Drop from the Block Diagram using the Ctrl + Space key combination immediately followed by **Ctrl + M**
+
+ 
+If an existing free text label is selected at the time of invocation of the Quick Drop shortcut, then the text from that label will automatically be placed into the bookmark editor ready for alteration or replacement.
+
+ 
+When launched from Quick Drop the Bookmark editor allows deferred placement of a new bookmark by placing the Bookmark on the cursor awaiting the user to click the target location on the block diagram rather than in the Default location (or static custom location specified in preferences). The user can click the block diagram to select the desired position or click **Esc** to cancel bookmark placement.
+
+ 
+To defer bookmark placement the user should complete the bookmark text in the editor and then click **Ctrl + M**
 
 
 # Bookmark Right Click Plugin
