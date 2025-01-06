@@ -52,7 +52,7 @@ Figure 6-Free label containing bookmark/text
 
 Clicking preferences launches the preferences editor where the four (4) predefined bookmarks can be edited and the colour of the resulting free label adjusted.
 
-![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image008.jpg)
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image008.png)
 
 Figure 7-Preferences editor
 
