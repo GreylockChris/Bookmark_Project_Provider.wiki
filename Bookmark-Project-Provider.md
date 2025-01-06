@@ -132,7 +132,9 @@ Figure 10-Edit Bookmark Right-Click Option for free text labels
 
 # Enahnced Bookmark Manager
 
-Installation of the Bookmark Project Provide includes an enhanced Bookmark Manager tool. This can be launched by selecting **View > Bookmark Manager** or by using Quick Drop with the shortcut **Ctrl+Space** followed by** Ctrl+K**
+Installation of the Bookmark Project Provider includes an enhanced Bookmark Manager tool. This can be launched by selecting **View > Bookmark Manager** or by using Quick Drop with the shortcut **Ctrl+Space** followed by** Ctrl+K**
+
+Upon launch you will be presented with a dialog where you can select the default Bookmark Manager or the Greylock Enhanced Bookmark Manager.
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image012.png)
 
