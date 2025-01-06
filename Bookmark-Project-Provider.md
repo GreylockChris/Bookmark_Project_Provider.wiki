@@ -148,6 +148,11 @@ Simply select the Bookmark you wish to replace and then right-click where you wi
 
 Figure 12-Bookmark Manager Right Click Menu
 
+Now you will be prompted to enter the new, replacement bookmark.
+
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image014.png)
+
+Figure 13-New bookmark dialog
 
 # Video Examples
 
