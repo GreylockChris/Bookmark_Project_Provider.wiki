@@ -130,6 +130,15 @@ You can invoke the New Bookmark editor by right-clicking on an existing free tex
 
 Figure 10-Edit Bookmark Right-Click Option for free text labels
 
+# Enahnced Bookmark Manager
+
+Installation of the Bookmark Project Provide includes an enhanced Bookmark Manager tool. This can be launched by selecting **View > Bookmark Manager** or by using Quick Drop with the shortcut **Ctrl+Space** followed by** Ctrl+K**
+
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image012.png)
+
+Figure 11-Bookmark Manager selection dialog
+
+
 # Video Examples
 
 The following instructional videos show the various ways of invoking the Bookmark Project Provider or associated tools.
