@@ -132,13 +132,21 @@ Figure 10-Edit Bookmark Right-Click Option for free text labels
 
 # Enahnced Bookmark Manager
 
-Installation of the Bookmark Project Provider includes an enhanced Bookmark Manager tool. This can be launched by selecting **View > Bookmark Manager** or by using Quick Drop with the shortcut **Ctrl+Space** followed by** Ctrl+K**
+Installation of the Bookmark Project Provider includes an enhanced Bookmark Manager tool. This can be launched by selecting **View > Bookmark Manager** or by using Quick Drop with the shortcut **Ctrl+Space** followed by **Ctrl+K**
 
 Upon launch you will be presented with a dialog where you can select the default Bookmark Manager or the Greylock Enhanced Bookmark Manager.
 
 ![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image012.png)
 
 Figure 11-Bookmark Manager selection dialog
+
+Upon launch the Greylock Enhanced Bookmark Manager behaves identically to the shipping (Default) manager with the addition of being able to find and replace a bookmark globally without having to open and edit individual VIs.
+
+Simply select the Bookmark you wish to replace and then right-click where you will be offered a menu item to replace the bookmark.
+
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image013.png)
+
+Figure 12-Bookmark Manager Right Click Menu
 
 
 # Video Examples
