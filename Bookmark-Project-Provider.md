@@ -82,7 +82,7 @@ Version 2.0.0.0 (and later) adds several further options for creating bookmarks 
 
 Enabled using the preferences window (figure 7 above) the Bookmark suggester is an additional tool that suggests appropriate bookmarks as you type into the bookmark editor window. Once enabled it is automatically launched when typing a # (hash) character into the New Bookmark editor window as shown below.
 
-![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image010.jpg)
+![](https://github.com/GreylockChris/Bookmark_Project_Provider/blob/Development/Greylock%20Technology/Bookmark%20Project%20Provider%20User%20Guide/Bookmark%20Project%20Provider%20User%20Guide.fld/image010.png)
 
 Figure-9 Bookmark Suggester
 
