@@ -58,7 +58,7 @@ Figure 7-Preferences editor
 
 To edit any of the four buttons simply edit the text in the White text entry box immediately below the button. Note that any text can be added, it does not need to contain #, if you simply want to add some text such as a part number or author name.
 
-Click on the Bookmark colour selector to bring up the colour selection palette. This allows the selection of a background colour or text colour for any free labels created using this project provider.
+Click on the Bookmark colour selector to bring up the colour selection palette. This allows the selection of a background colour or text colour for an``y free labels created using this project provider.``
 
 By default new Bookmarks are created as the Top, leftmost item on the block diagram however the preferences editor allows a custom location to be specified.
 
@@ -87,9 +87,12 @@ Enabled using the preferences window (figure 7 above) the Bookmark suggester is 
 Figure-9 Bookmark Suggester
 
 Its contents (suggestions) comprise of bookmarks from the following sources:
+
 •	Recently added bookmarks
 •	Preferred bookmarks 
 •	Currently used bookmarks in the active VI/Project (depending on the context in which tool was launched)
+•	VI Analyzer Ignore Bookmarks (Optional setting in preferences)
+
 
 Continuing to type the characters of the desired bookmark will filter the suggested items further. Items can be selected by continuing to type the bookmark or using the UP / DOWN cursor buttons to navigate the list.
 
